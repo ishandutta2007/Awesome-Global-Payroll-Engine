@@ -1,6 +1,6 @@
 # Awesome-Global-Payroll-Engine
 
-# Top Global Payroll Engine Ecosystem
+## Top Global Payroll Engine Ecosystem
 
 **Curated List of SaaS Products & Open-Source GitHub Projects**  
 *Focused on Embedded Payroll APIs, Multi-Country Calculation Engines & Self-Hosted Payroll Frameworks*  
